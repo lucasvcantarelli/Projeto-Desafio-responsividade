@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+main {
+    height: 100vh;
+    width: 100vw;
+    display: inline-block;
+}
+
+.topo-site {
+    margin: 44px 23px 0 76px;
+    word-spacing: 43px;
+    cursor: pointer;
+
+    font-size: 24px;
+    font-weight: 600;
+    color: #989D9C;
+}
+
+.topo-site :hover{
+    opacity: 0.8;
+}
+.topo-site :active{
+    opacity: 0.6;
+}
+
+
+
+
+.button-header {
+    height: 41px;
+    width: 130px;
+    background: #665AE1;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+
+    font-weight: 600;
+    font-size: 24px;
+    color: #FFFFFF;
+}
+
+.button-header:active{
+    opacity: 0.6;
+}
+
+img {
+    margin: 217px 86px 183px 125px;
+
+}
+
+.lado-direito {
+    display: inline-block;
+    margin-top: 217px;
+    position: absolute;
+
+}
+
+h1 {
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 100%;
+    height: 122px;
+    width: 513px;
+
+    color: #515151;
+
+}
+
+h2 {
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 100%;
+    height: 71px;
+    width: 448px;
+
+    color: #515151;
+}
+
+p {
+    height: 87px;
+    width: 515px;
+    margin-top: 32px;
+
+
+    font-weight: 400;
+    font-size: 24px;
+    color: #848484;
+    text-align: center;
+}
+
+.button-section {
+    margin-top: 65px;
+    height: 64px;
+    width: 239px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    background: #ADFF00;
+    filter: drop-shadow(0px 9px 4px rgba(0,0,0,0.25));
+
+    font-size: 28px;
+    font-weight: 700;
+    color: #000000;
+    line-height: 100%;
+}
+
+.button-section:hover{
+    opacity: 0.8;
+}
+
+.button-section:active{
+    opacity: 0.6;
+}
+
+@media screen and (max-width: 800px) {
+
+    main{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-left: 5px;
+        
+        
+    }
+
+
+    .topo-site{
+        display: none;
+    }
+
+    img {
+
+        display: block;
+        margin: 102px 20px ; 
+        height: auto;
+        max-width: 100%;
+        width: 354px;
+        
+    }
+
+    .lado-direito{
+        margin: 5% 0 5px 0;
+        
+    }
+
+    h1{
+        height: 52px;
+        margin: 85% 0 0 0;
+        font-size: 50px;
+       
+    }
+
+    h2{
+        font-size: 30px;
+        height: 37px;
+        margin: 0;
+        width: 100%;
+        
+       
+    }
+
+    p{
+        display: none;
+    }
+
+    .button-section{
+        margin: 20px auto;
+        text-align: center;
+  }
+}
+
+@media screen and (max-width: 330px) {
+
+    
+    img {
+       max-width: 90%;
+       margin-top: 50px;
+       margin-left: center;
+        
+    }
+
+    h1{
+        height: 52px;
+        margin: 65% 0 0 0;
+        font-size: 50px;
+}
+
+
+}
